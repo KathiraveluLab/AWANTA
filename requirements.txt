@@ -31,7 +31,7 @@ python-dateutil==2.9.0.post0
 pytz==2026.5
 pywin32==312; sys_platform == 'win32'
 PyYAML==6.0.3
-repoze.lru==0.7
+repoze.lru==0.8
 requests==2.33.0
 rfc3986==2.0.0
 ripe.atlas.cousteau==2.2.0
