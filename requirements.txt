@@ -32,7 +32,7 @@ pytz==2026.5
 pywin32==312; sys_platform == 'win32'
 PyYAML==6.0.3
 repoze.lru==0.7
-requests==2.33.0
+requests==2.34.2
 rfc3986==2.0.0
 ripe.atlas.cousteau==2.2.0
 ripe.atlas.sagan==2.0.1
